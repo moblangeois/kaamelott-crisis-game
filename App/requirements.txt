@@ -1,0 +1,13 @@
+# requirements.txt - Kaamelott Crisis Game
+# Tested with Python 3.10, 3.11, 3.12
+#
+# Install: pip install -r requirements.txt
+
+# Game engine - pygame-ce (Community Edition, maintained fork)
+pygame-ce>=2.4.0,<3.0.0
+
+# Environment configuration
+python-dotenv>=1.0.0,<2.0.0
+
+# OpenAI-compatible API client (for OpenRouter)
+openai>=1.0.0,<2.0.0

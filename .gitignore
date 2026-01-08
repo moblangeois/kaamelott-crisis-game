@@ -1,0 +1,17 @@
+# Article académique (soumission revue, pas open source)
+Article_SIM*.md
+Structure_Papier*.md
+*.doc
+*.docx
+Pilote.doc
+
+# Claude Code settings
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs de sessions
+App/logs/
